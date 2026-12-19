@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171412"><title>STAFF ACCESS | MEMENTO</title><link rel="stylesheet" href="assets/style.css"></head>
+<body class="staff-page"><div class="topline"></div><main class="staff-shell"><a class="brand" href="index.html"><span class="brand-mark"><span>M</span></span><span><span class="brand-name">MEMENTO</span><span class="brand-sub">THEATRE COMPANY</span></span></a>
+<div class="staff-card"><div class="section-kicker">INTERNAL ACCESS · PERSONNEL ONLY</div><h1>Staff Portal</h1><p class="staff-intro">MEMENTO 구성원 전용 공간입니다.<br>등록된 사내 계정으로 접속해 주세요.</p>
+<form id="staff-login"><div class="field"><label for="staff-id">EMPLOYEE ID</label><input id="staff-id" autocomplete="username" placeholder="사번 또는 아이디" required></div><div class="field"><label for="staff-password">PASSWORD</label><input id="staff-password" type="password" autocomplete="current-password" placeholder="비밀번호" required></div><label class="remember"><input type="checkbox"> 아이디 기억하기</label><button class="submit-btn" type="submit">ENTER THE PORTAL ↗</button></form>
+<p class="staff-help">접속에 문제가 있습니까? <a href="index.html#contact">관리팀에 문의</a></p>
+<div class="prototype-note">DEMO INTERFACE · 로그인은 화면 시연용이며 실제 계정 인증이나 보안 기능은 연결되어 있지 않습니다.</div>
+</div><a class="back-link" href="index.html">← RETURN TO MAIN WEBSITE</a></main>
+<style>
+body.staff-page{min-height:100vh;background:radial-gradient(ellipse at 50% 35%,#3b2024 0,#1b1515 46%,#100e0d 100%);color:#f1e7da}.staff-shell{min-height:calc(100vh - 4px);max-width:520px;margin:auto;padding:48px 24px;display:flex;flex-direction:column;align-items:center}.staff-shell>.brand{margin-bottom:42px}.staff-card{width:100%;background:#f1ece3;color:#211b18;padding:42px;box-shadow:0 25px 80px rgba(0,0,0,.35)}.staff-card h1{font:500 54px var(--serif);margin:5px 0}.staff-intro{font-size:11px;color:#796e62;line-height:2;margin-bottom:28px}.staff-card form{display:grid;gap:16px}.staff-card .field input{background:#faf8f3}.remember{display:flex;gap:8px;align-items:center;font-size:10px;color:#74695e}.staff-card .submit-btn{margin-top:8px}.staff-help{text-align:center;font-size:10px;color:#786d62;margin:22px 0}.staff-help a{color:#722b35;text-decoration:underline}.prototype-note{border-top:1px solid #d6cbbd;padding-top:13px;color:#927f6c;font-size:9px;line-height:1.8}.back-link{margin-top:28px;color:#c5a979;font-size:9px;letter-spacing:.15em}@media(max-width:560px){.staff-card{padding:28px 22px}}
+</style>
+<script>
+document.getElementById('staff-login').addEventListener('submit',function(event){event.preventDefault();alert('직원 포털 화면 시연으로 이동합니다. 실제 로그인 인증은 구현되어 있지 않습니다.');window.location.href='staff-portal.html';});
+</script></body></html>
